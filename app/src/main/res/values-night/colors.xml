@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Variante oscura de colors.xml: reutiliza los MISMOS nombres que
+  values/colors.xml a propósito, para que todos los layouts existentes
+  (que referencian @color/background_light, @color/surface_light, etc.)
+  se adapten automáticamente al modo oscuro sin tener que tocar cada XML.
+-->
+<resources>
+    <color name="telegram_blue">#2AABEE</color>
+    <color name="telegram_blue_dark">#1A2733</color>
+    <color name="accent">#54A9EB</color>
+    <color name="background_light">#0F1720</color>
+    <color name="background_dark">#0B1218</color>
+    <color name="surface_light">#1B2733</color>
+    <color name="surface_dark">#151F28</color>
+    <color name="error">#EF5350</color>
+    <color name="success">#66BB6A</color>
+    <color name="text_primary_light">#EAF0F5</color>
+    <color name="text_secondary_light">#9AAAB6</color>
+</resources>

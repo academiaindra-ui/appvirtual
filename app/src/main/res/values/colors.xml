@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="telegram_blue">#2AABEE</color>
+    <color name="telegram_blue_dark">#229ED9</color>
+    <color name="accent">#54A9EB</color>
+    <color name="background_light">#F5F7FA</color>
+    <color name="background_dark">#121B22</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E2A32</color>
+    <color name="error">#E53935</color>
+    <color name="success">#43A047</color>
+    <color name="text_primary_light">#1A1A1A</color>
+    <color name="text_secondary_light">#6B7680</color>
+</resources>

@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Telegram Admin</string>
+
+    <!-- Navegación -->
+    <string name="title_dashboard">Panel</string>
+    <string name="title_rules">Reglas</string>
+    <string name="title_messages">Mensajes</string>
+    <string name="title_history">Historial</string>
+    <string name="title_settings">Configuración</string>
+
+    <!-- Configuración de conexión -->
+    <string name="label_bot_token">Token del bot</string>
+    <string name="hint_bot_token">Pega aquí el token que te dio @BotFather</string>
+    <string name="btn_connect">Conectar</string>
+    <string name="btn_disconnect">Desconectar</string>
+    <string name="status_connected">Conectado como %1$s</string>
+    <string name="status_disconnected">Sin conexión</string>
+
+    <!-- Reglas -->
+    <string name="btn_add_rule">Nueva regla</string>
+    <string name="label_trigger">Texto que activa la regla</string>
+    <string name="label_response">Respuesta automática</string>
+    <string name="label_chat_scope">Chats permitidos (vacío = todos)</string>
+    <string name="switch_active">Activa</string>
+
+    <!-- Historial -->
+    <string name="empty_history">Todavía no hay actividad registrada</string>
+
+    <!-- Import / Export -->
+    <string name="btn_export">Exportar configuración</string>
+    <string name="btn_import">Importar configuración</string>
+    <string name="export_success">Configuración exportada correctamente</string>
+    <string name="import_success">Configuración importada correctamente</string>
+    <string name="import_error">No se pudo importar el archivo</string>
+
+    <string name="cd_delete">Eliminar</string>
+    <string name="cd_edit">Editar</string>
+
+    <!-- Configuración (Parte 2) -->
+    <string name="title_monitor">Monitor</string>
+    <string name="settings_section_theme">Apariencia</string>
+    <string name="settings_theme_system">Sistema</string>
+    <string name="settings_theme_light">Claro</string>
+    <string name="settings_theme_dark">Oscuro</string>
+    <string name="settings_section_engine">Motor</string>
+    <string name="settings_poll_interval">Intervalo de polling (segundos)</string>
+    <string name="settings_max_history">Historial máximo de eventos</string>
+    <string name="settings_first_match_only">Detenerse en la primera regla que coincide</string>
+    <string name="settings_max_retries">Reintentos ante errores</string>
+    <string name="settings_retry_backoff">Espera entre reintentos (ms)</string>
+    <string name="settings_verbose_logging">Logs detallados</string>
+    <string name="settings_section_data">Configuración</string>
+    <string name="btn_export_full">Exportar todo</string>
+    <string name="btn_import_full">Importar todo</string>
+    <string name="btn_reset_defaults">Restaurar valores por defecto</string>
+    <string name="settings_save">Guardar</string>
+    <string name="settings_saved">Configuración guardada</string>
+    <string name="settings_reset_done">Se restauraron los valores por defecto</string>
+
+    <!-- Monitor -->
+    <string name="monitor_current_state">Estado actual del motor</string>
+    <string name="monitor_stats">Actividad de esta sesión</string>
+    <string name="monitor_stat_processed">Procesados</string>
+    <string name="monitor_stat_replies">Respuestas</string>
+    <string name="monitor_stat_errors">Errores</string>
+    <string name="monitor_stat_retries">Reintentos</string>
+    <string name="monitor_empty">Todavía no hay eventos en esta sesión</string>
+    <string name="monitor_live_events">Eventos en vivo</string>
+</resources>
